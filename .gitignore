@@ -1,0 +1,11 @@
+*.iso
+*.cso
+*.zip
+*.bin
+*.lzp
+*.ppst
+*.avi
+*.log
+.env*
+memstick/
+node_modules/
