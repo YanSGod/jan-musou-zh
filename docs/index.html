@@ -12,6 +12,29 @@
 <meta property="og:title" content="雀·三国无双 PSP 简体中文汉化修订版 · YanSGod">
 <meta property="og:description" content="日版 ULJM05136，修订 48 名武将的对局字幕和界面文字。">
 <meta property="og:image" content="https://yansgod.github.io/jan-musou-zh/type.png">
+<meta property="og:image:alt" content="雀·三国无双日文原版与五套中文牌面字形对照">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="420">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "雀·三国无双 PSP 简体中文汉化修订补丁",
+  "alternateName": ["雀三国无双汉化补丁", "雀・三國無双 ULJM05136 简体中文补丁"],
+  "author": {"@type": "Person", "name": "YanSGod", "url": "https://github.com/YanSGod"},
+  "url": "https://yansgod.github.io/jan-musou-zh/",
+  "applicationCategory": "UtilitiesApplication",
+  "softwareRequirements": "64 位 Node.js，PSP 日版 ULJM05136 原始 ISO",
+  "softwareVersion": "1.0.0",
+  "inLanguage": "zh-Hans",
+  "downloadUrl": "https://github.com/YanSGod/jan-musou-zh/releases/download/v1.0.0/jan-musou-zh-JP.zip",
+  "releaseNotes": "https://github.com/YanSGod/jan-musou-zh/releases/tag/v1.0.0",
+  "image": "https://yansgod.github.io/jan-musou-zh/type.png"
+}
+</script>
+<script src="./verify.js" defer></script>
 <style>
 :root{--ink:#182f2d;--paper:#f8f6ed;--line:#d9d5c7;--red:#9c362c;--serif:'Songti SC','Noto Serif CJK SC',SimSun,serif}
 *{box-sizing:border-box}
@@ -42,6 +65,9 @@ ol{padding-left:1.45em}li{padding:0 0 10px .2em}li::marker{color:var(--red);font
 code{font:14px/1.7 Consolas,monospace;color:#723d2e;overflow-wrap:anywhere}
 details{background:#eeece2;padding:12px 16px;margin-bottom:24px}
 summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;font-size:14px}
+#verify input{display:block;max-width:100%;margin:10px 0;font:inherit}
+#verify input::file-selector-button{background:var(--ink);color:var(--paper);border:0;border-radius:3px;font:inherit;padding:5px 12px;cursor:pointer}
+#verify output{display:block;font-weight:700}
 figure{display:flex;align-items:center;gap:16px;margin:18px 0;}
 img{width:48%;min-width:110px;max-width:216px;height:auto;border-radius:3px}
 figcaption,footer,.fine{font-size:14px;color:#55615e}
@@ -53,27 +79,33 @@ footer{padding:23px 0 36px;border-top:1px solid var(--line);flex-wrap:wrap}
 <header><b>YanSGod</b><nav><a href="#install">安装说明</a><a href="https://github.com/YanSGod/jan-musou-zh">GitHub ↗</a></nav></header>
 <main>
 <div class="hero">
-<div class="tag">PSP　/　ULJM05136</div>
+<div class="tag">PSP　/　ULJM05136　/　v1.0.0</div>
 <h1>雀·三国无双<small>简体中文汉化修订版</small></h1>
 <p>在原 V6 汉化的基础上，重新核对了 48 名武将的 7,104 条对局字幕，补译菜单和存档提示，保留日语配音。</p>
-<div class="actions"><a class="download" href="https://github.com/YanSGod/jan-musou-zh/releases/latest/download/jan-musou-zh-JP.zip">下载日版直打补丁 <span>↓</span></a><a href="https://github.com/YanSGod/jan-musou-zh/releases">查看发布记录</a></div>
+<div class="actions"><a class="download" href="https://github.com/YanSGod/jan-musou-zh/releases/download/v1.0.0/jan-musou-zh-JP.zip">下载日版直打补丁 <span>↓</span></a><a href="#verify">校验补丁 ZIP</a><a href="https://github.com/YanSGod/jan-musou-zh/releases">查看发布记录</a></div>
 </div>
 <div class="notes">
 <section id="install"><h2><span>01</span>先核对底版</h2>
 <p>仅适用于自备的 PSP 日版《<span lang="ja">雀・三國無双</span>》原始 ISO。无需预装旧汉化，已修改的镜像和 CSO 不能直接使用。补丁不含游戏镜像。</p>
 <ol>
 <li>备份存档，完整解压 <code>jan-musou-zh-JP.zip</code>，安装 <a href="https://nodejs.org/">Node.js</a> 64 位 LTS 版，建议 22 或更新版本。</li>
-<li>在 Windows 上将原始 ISO 拖到 <code>patch.cmd</code>。程序在本地生成新文件，保留原文件。</li>
+<li>在 Windows 上将原始 ISO 拖到 <code>patch.cmd</code>。程序会在脚本所在目录生成 <code>ULJM05136-zh.iso</code>，保留原文件。</li>
 <li>看到“校验通过”后，用 PPSSPP 打开输出文件。首次载入建议用游戏内存档。</li>
 </ol>
-<details><summary>原版校验失败怎么办？</summary>
+<details id="verify">
+<summary>校验补丁 ZIP（v1.0.0）</summary>
+<p>请选择发布页的 <code>jan-musou-zh-JP.zip</code>，大小为 <data value="10201152">10,201,152</data> 字节。GitHub 自动生成的源码包另有校验值。</p>
+<p><label hidden>浏览器只在本机核对 ZIP，不上传文件。无需选择 ISO。<input type="file" accept=".zip" id="zip"></label><output for="zip" aria-live="polite"></output></p>
+<p>SHA-256<br><code class="sha256">3b819e57c0dbb896dbca65a8948fc5005a50992d4e7a07412d6291b60fc9a9dd</code></p>
+</details>
+<details><summary>补丁包没问题，为什么原版校验失败？</summary>
 <p>请核对输入文件。日版原盘大小为 630,585,344 字节，SHA-256 为</p>
 <code>d23eb264aa48697bc2a917a09370a4a6afcc4927fc8e1f5604b25ae478e0e929</code>
 <p>改名无法改变文件内容。命令行用法和输出摘要见 <a href="https://github.com/YanSGod/jan-musou-zh#安装">仓库说明</a>。</p>
 </details></section>
 <section><h2><span>02</span>字形改了哪里</h2>
 <p>“剩余”和数字共用一张小贴图。为了让中文在原来的宽度里读得清，最后一轮把“东”和“剩余”从 16 像素调到 15 像素。</p>
-<figure><img src="./type.png" alt="原版日文字形与修订后的东和剩余对照" width="432" height="420"><figcaption>从上到下为日版、之前的修订版和当前五套牌面。图片由贴图资源放大生成。</figcaption></figure>
+<figure><img src="./type.png" alt="原版日文字形与修订后的东和剩余对照" width="480" height="420"><figcaption>从上到下为日版、之前的修订版和当前五套牌面。图片由贴图资源放大生成。</figcaption></figure>
 <p class="fine">修订过程中在桌面版 PPSSPP 做过部分测试，最终字形只做了资源回读。安卓实机、联机和完整剧情仍待验证。</p></section>
 </div>
 <footer><span>非官方修订 · 沿用原团队的部分译文和字库，使用 AI 辅助翻译和排查。</span><a href="https://github.com/YanSGod/jan-musou-zh/issues">反馈漏译或错位 ↗</a></footer>

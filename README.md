@@ -1,8 +1,8 @@
 # 雀·三国无双｜PSP 简体中文汉化修订版
 
-**[下载日版直打补丁](https://github.com/YanSGod/jan-musou-zh/releases/latest/download/jan-musou-zh-JP.zip)**　·　[反馈漏翻或错位](https://github.com/YanSGod/jan-musou-zh/issues/new)　·　[原汉化介绍](https://www.bilibili.com/video/BV12LsM6hEFZ/)
+**[下载日版直打补丁 v1.0.0](https://github.com/YanSGod/jan-musou-zh/releases/download/v1.0.0/jan-musou-zh-JP.zip)**　·　[校验补丁 ZIP](https://yansgod.github.io/jan-musou-zh/#verify)　·　[反馈漏翻或错位](https://github.com/YanSGod/jan-musou-zh/issues/new)　·　[原汉化介绍](https://www.bilibili.com/video/BV12LsM6hEFZ/)
 
-**2026.12.15　/　ULJM05136　/　保留日语配音**
+**2026.12.15　/　日版《雀・三國無双》　/　ULJM05136　/　保留日语配音**
 
 最初想修的是两处小细节。点进存档，提示已经是中文，下面却还是「はい」「いいえ」。进了牌桌，武将开口说的话，有时也和字幕对不上。
 
@@ -27,7 +27,7 @@
 
 ## 安装
 
-1. 下载页首的 **jan-musou-zh-JP.zip**，或点 **Code → Download ZIP**，解压整个文件夹。安装 [Node.js](https://nodejs.org/) 的 64 位 LTS 版本，建议 22 或更新版本。
+1. 下载页首的 **jan-musou-zh-JP.zip**，解压整个文件夹。安装 [Node.js](https://nodejs.org/) 的 64 位 LTS 版本，建议 22 或更新版本。
 2. 备份存档。Windows 用户可把日版 ISO 拖到 `patch.cmd` 上。也可以在解压后的目录打开终端，将下方的输入路径换成日版 ISO 路径。
 
 ~~~sh
@@ -35,8 +35,17 @@ node apply.cjs "0660.iso" "ULJM05136-zh.iso"
 ~~~
 
 3. 看到“校验通过”后，用 PPSSPP 打开新生成的 ISO。安卓用户可先在电脑上完成补丁，再把输出文件传到手机。首次载入建议用游戏内存档。
-   
-程序离线运行，不修改输入文件。若提示输出已存在，请换一个输出文件名。若输入校验失败，请核对底版，单纯改名无法改变文件内容。
+
+程序离线运行，不修改输入文件。使用拖放时，输出文件 `ULJM05136-zh.iso` 与 `patch.cmd` 放在同一目录。若提示输出已存在，先保留已有文件，改用上面的命令行指定新文件名。
+
+<details>
+<summary>补丁 ZIP 校验通过，为什么还提示输入校验失败？</summary>
+
+网页检查的是发布页的补丁包。程序运行时检查的是你的日版原始 ISO。请对照下面的原盘大小和摘要，改名不会改变校验结果。
+
+发布包 `jan-musou-zh-JP.zip` 共 10,201,152 字节，SHA-256 为 `3b819e57c0dbb896dbca65a8948fc5005a50992d4e7a07412d6291b60fc9a9dd`。GitHub 自动生成的 Source code 和 Code → Download ZIP 是仓库快照，校验值不同。
+
+</details>
 
 <details>
 <summary>查看输入与输出的 SHA-256</summary>
